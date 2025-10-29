@@ -1,0 +1,4 @@
+pico-4layer-learning-backups/
+*.lck
+fp-info-cache
+fp-lib-table
