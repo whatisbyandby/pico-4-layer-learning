@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "RP2040_minimal_r2")(type "KiCad")(uri "C:/Users/whati/OneDrive/Documents/KiCad/Minimal-KiCAD-Example/minimal/RP2040_minimal_r2/RP2040_minimal_r2.pretty")(options "")(descr ""))
+)
